@@ -1,15 +1,23 @@
-field,display_name,browse_link,external_link,dc_map,schema_map
-title,Title,,,DCTERMS.title,headline
-creator,Creator,,,DCTERMS.creator,creator
-date,Date Created,,,DCTERMS.date,dateCreated
-description,Description,,,DCTERMS.description,description
-subject,Subjects,true,,DCTERMS.subject,keywords
-location,Location,,,DCTERMS.coverage,contentLocation
-latitude,Latitude,,,,
-longitude,Longitude,,,,
-source,Source,,,,
-identifier,Source Identifier,,,,
-type,Type,,,DCTERMS.type,
-format,Format,,,,encodingFormat
-language,Language,,,DCTERMS.language,
-rightsstatement,,,,DCTERMS.rights,license
+field,display_name,browse_link,external_link,
+title,Creator,,
+date,Date Created,,
+age,Age of Creator,,
+country,Country,,,,
+region,Region,,
+locality,Locality,,
+signature,Maker's Signature,,
+verse,Verse,,
+elements,Sampler Elements,true,
+signature_elements,Signature Elements,true,
+verse_id,Verse Type,true,
+material;Material,,
+description,Description,,
+biography,Provenance,,
+family,Family,true,
+museum,Museum,,
+location,Museum Location,,
+latitude,Latitude,,
+longitude,Longitude,,
+id,Museum ID Number,,
+link,Object Page,,true,
+accession_year,Accession Year,,
