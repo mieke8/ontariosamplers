@@ -18,16 +18,16 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: Upper Canada Samplers
+title: Embroidery Samplers in Ontario Museums
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: Embroidery Samplers from Upper Canada, 1800-1900
+tagline: Eighteenth and Nineteenth Centuries
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
 description: A catalogue of embroidery samplers located in Ontario museums.
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
 keywords: embroidery; samplers; Ontario; Canada; 19th century
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
-author: CollectionBuilder
+author: Mieke Young
 
 ##########
 # COLLECTION SETTINGS
