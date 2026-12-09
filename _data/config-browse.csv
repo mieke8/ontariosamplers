@@ -2,6 +2,12 @@ field,display_name,btn,hidden,sort_name,facet_name
 date,Date,,,Date Created
 description,,,true,
 creator,Creator,,,
-subject,,true
+country,Country,,,
+age,Age of Creator,,,
+verse_source,Verse Source,,,Date Created
+museum,Museum,,,
+museums_location,Museum Location,,,
+related_samplers,Related Samplers,,,Date Created
+subject,Elements,true
 location,,true,,,Location Depicted
 identifier,,,true,Identifier

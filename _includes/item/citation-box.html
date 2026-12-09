@@ -4,11 +4,10 @@
 
 {%- endcomment -%}
 <div class="card">
-    <div class="card-header">Attribution</div>
+    <div class="card-header">Citation</div>
     <div class="card-body">
         <dl>
-            <dt>Citation:</dt>
-            <dd>"{{ page.title }}", {{ page.date }}, {{embroidery sampler}}, {{ page.museum }}, {{page.museum_location}}, {{page.accession_number }}.</a></dd>
+            <dd>{{ page.title }}, {{ page.date | default: "n.d." }}, {{ "embroidery sampler" }}, {{ page.museum }}, {{page.museum_location}}, {{"Ontario"}}, {{page.accession_number }}, <a href="{{page.link}}">{{page.link}}</a>.</dd>
         </dl>
     </div>
 </div>

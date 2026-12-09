@@ -4,4 +4,6 @@ date,true,true
 creator,true,false
 description,true,true
 subject,true,true
-location,true,false
+museum,true,true
+verse_source,true,true
+family_network,true,true
