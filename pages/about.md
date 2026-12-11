@@ -20,7 +20,7 @@ padding: 6em
 
 This collection is a digital history project part of a history MA thesis on nineteenth-century embroidery samplers from Upper Canada and located in Ontario museums. Images, descriptions, and provenance information for each item belongs to the original museum institution cited. This website is intended for educational purposes only.
 
-{% include feature/button.html text="Button Link to Somewhere" link="https://collectionbuilder.github.io/collectionbuilder-gh/feature_options.html/" color="success" %}
+{% include feature/button.html text="Unessay (to be added)" link="https://collectionbuilder.github.io/collectionbuilder-gh/feature_options.html/" color="success" %}
 
 {% include feature/image.html objectid="samp_0027" width="75" %} 
 
