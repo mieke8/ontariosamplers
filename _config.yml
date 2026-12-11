@@ -8,9 +8,9 @@
 # URL VARIABLES
 #
 # site domain, full URL to the production location of your collection
-url: 
+url: https://mieke8.github.io/ontariosamplers
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: 
+baseurl: /ontariosamplers
 # location of code, the full url to your github repository
 source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
 
@@ -23,7 +23,7 @@ title: Embroidery Samplers in Ontario Museums
 tagline: A Digital History Project
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: A catalogue of embroidery samplers located in Ontario museums.
+description: In the eighteenth and nineteenth centuries, girls and young women in Canada, the United States, and the United Kingdom stitched embroidery samplers as part of their practical and moral education. This website brings together samplers from various Ontario museums to examine this aspect of Canadian material history.
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
 keywords: embroidery; samplers; Ontario; Canada; 19th century
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
