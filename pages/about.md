@@ -18,9 +18,7 @@ padding: 6em
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-## About the Project
-
-This collection is a digital history project and part of a history MA thesis on nineteenth-century embroidery samplers from Upper Canada and located in Ontario museums. Images, descriptions, and provenance information for each item belongs to the original museum institution cited. This website is intended for educational purposes only.
+This collection is a digital history project part of a history MA thesis on nineteenth-century embroidery samplers from Upper Canada and located in Ontario museums. Images, descriptions, and provenance information for each item belongs to the original museum institution cited. This website is intended for educational purposes only.
 
 {% include feature/button.html text="Button Link to Somewhere" link="https://collectionbuilder.github.io/collectionbuilder-gh/feature_options.html/" color="success" %}
 
